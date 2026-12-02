@@ -44,8 +44,11 @@ polarizability value is proved here. That layer is the GAP
 step.
 
 Physlib holds QuantumMechanics/Hydrogen/Basic.lean, the
-hydrogen atom basics, and QuantumMechanics/Hydrogen/
-Rydberg.lean, the Rydberg spectral series. This library
+hydrogen atom basics, QuantumMechanics/Hydrogen/
+Rydberg.lean, the Rydberg spectral series, and
+QuantumMechanics/Hydrogen/LaplaceRungeLenzVector.lean,
+the Laplace-Runge-Lenz vector for the hydrogen atom.
+This library
 never rebuilds that start. It builds the layer beyond it:
 recorded level algebra, a molecular binding class, and a
 polarizability class. The audit counts for the audit terms
